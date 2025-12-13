@@ -19,7 +19,8 @@
 				"monochromeImage": "./assets/images/android-icon-monochrome.png"
 			},
 			"edgeToEdgeEnabled": true,
-			"predictiveBackGestureEnabled": false
+			"predictiveBackGestureEnabled": false,
+			"package": "com.moseswong.ChessPuzzle"
 		},
 		"web": {
 			"output": "static",
@@ -29,7 +30,7 @@
 			[
 				"expo-asset",
 				{
-					"assets": ["./assets/database/popular_puzzles.db"]
+					"assets": []
 				}
 			],
 			[
@@ -38,7 +39,6 @@
 					"enableFTS": true,
 					"useSQLCipher": true,
 					"android": {
-						// Override the shared configuration for Android
 						"enableFTS": false,
 						"useSQLCipher": false
 					}
@@ -61,6 +61,12 @@
 		"experiments": {
 			"typedRoutes": true,
 			"reactCompiler": true
+		},
+		"extra": {
+			"router": {},
+			"eas": {
+				"projectId": "11ad7743-0bc0-40d8-aa3a-f9ca2c7197f1"
+			}
 		}
 	}
 }

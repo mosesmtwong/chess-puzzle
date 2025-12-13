@@ -13,7 +13,7 @@ export default function RootLayout() {
 				},
 			}}
 		>
-			<Stack.Screen name="chessboard" options={{ title: "Chessboard" }} />
+			<Stack.Screen name="index" options={{ title: "Chessboard" }} />
 		</Stack>
 	);
 }
